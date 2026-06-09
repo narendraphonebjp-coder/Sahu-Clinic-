@@ -1,0 +1,6 @@
+{
+  "name": "Sahu Clinic",
+  "description": "Official website of Sahu Clinic, Lalitpur - premier clinic for Orthopedic Surgery, Chest & Pulmonary Medicine, and multi-specialty care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
